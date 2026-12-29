@@ -24,6 +24,6 @@
 
 ### 📌 Proyecto Destacado
 - 🖥️ **Tienda Tech** (`heag91.github.io/tienda-tech`): Aplicación de comercio electrónico interactiva con búsqueda recursiva en árbol de categorías, gestión dinámica de carrito y diseño oscuro responsivo.
-### 🧩 Snippets y Utilidades en JavaScript
-- 📂 **GitHub Gists (`gist.github.com/HEAG91`):** Validador de fortaleza de contraseñas (`RegExp`) y Motor de Catálogo Inmutable (`POO`).
+### 🧩 Snippets y Utilidades en JavaScript y CSS
+- 📂 **GitHub Gists (`gist.github.com/HEAG91`):** Validador de fortaleza de contraseñas (`RegExp`), Motor de Catálogo Inmutable (`POO`) y Sistema de Tarjetas Responsivas (`CSS Flexbox`).
 
