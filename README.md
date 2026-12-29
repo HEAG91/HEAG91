@@ -1,16 +1,26 @@
-## Hi there 👋
+<div align="center">
+  <h1>👋 ¡Hola! Soy Héctor Eduardo (HEAG91)</h1>
+  <h3>💻 Desarrollador Frontend | Apasionado por interfaces modernas y código limpio</h3>
+</div>
 
-<!--
-**HEAG91/HEAG91** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🚀 Sobre mí
+- 🌱 Actualmente enfocándome en **Desarrollo Web Frontend**, **JavaScript moderno (ES6+)** y arquitectura de aplicaciones.
+- 🧠 Aplicando lógica de programación, **Programación Orientada a Objetos (POO)** y estructuras de datos en proyectos reales.
+- 🎯 Objetivo: Crear experiencias web rápidas, intuitivas y responsivas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Stack Tecnológico & Herramientas
+
+| Categoría | Tecnologías |
+| :--- | :--- |
+| **Lenguajes & Web** | 🌐 HTML5 • 🎨 CSS3 • ⚡ JavaScript (ES6+ / POO) |
+| **Control de Versiones** | 🔀 Git • 🐙 GitHub |
+| **Entorno & Herramientas** | 💻 Visual Studio Code • 📐 Diseño Responsivo (Flexbox / Grid) |
+
+---
+
+### 📌 Proyecto Destacado
+- 🖥️ **Tienda Tech** (`heag91.github.io/tienda-tech`): Aplicación de comercio electrónico interactiva con búsqueda recursiva en árbol de categorías, gestión dinámica de carrito y diseño oscuro responsivo.
