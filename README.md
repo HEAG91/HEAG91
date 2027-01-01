@@ -6,8 +6,7 @@
 
 ### React • JavaScript (ES6+) • HTML5 • CSS3
 
-Enfocado en construir interfaces web limpias, accesibles y 100% responsivas, transformando ideas en código escalable y mantenible.  
-Actualmente en la recta final de mi formación como Desarrollador Frontend en **Códica**.
+
 
 [![LinkedIn](https://shields.io)](https://linkedin.com)
 [![Tienda Tech Demo](https://shields.io)](https://github.io)
