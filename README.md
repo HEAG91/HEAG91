@@ -1,6 +1,7 @@
 <div align="center">
 
 # Hola, soy Héctor Eduardo Aguilar Gonzalez 👋
+**Disponible para incorporación inmediata:** Estoy buscando mi primera oportunidad como **Desarrollador Frontend Junior (100% remoto)**.
 ### Desarrollador Frontend Junior | React, JavaScript (ES6+), HTML5 y CSS3
 
 Enfocado en construir interfaces web limpias, accesibles y 100% responsivas, transformando ideas en código escalable y mantenible. Actualmente en la recta final de mi formación como Desarrollador Front-end en **Códica**.
