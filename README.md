@@ -7,6 +7,8 @@ Enfocado en construir interfaces web limpias, accesibles y 100% responsivas, tra
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hector-aguilar-dev)
 [![Proyecto Destacado](https://img.shields.io/badge/Tienda_Tech_Demo-111827?style=for-the-badge&logo=githubpages&logoColor=white)](https://heag91.github.io/tienda-tech)
+[![Proyecto Destacado](https://img.shields.io/badge/AdminGrid_Demo-111827?style=for-the-badge&logo=githubpages&logoColor=white)](https://heag91.github.io/dashboard-admin-grid)
+
 [![Email](https://img.shields.io/badge/Contactar_por_Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aguilahector.ed9394@gmail.com)
 
 </div>
