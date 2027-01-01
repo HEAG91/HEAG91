@@ -1,6 +1,5 @@
 <div align="center">
 
-
 # Hola, soy Héctor Eduardo Aguilar González 👋
 
 **Disponible para incorporación inmediata:** Estoy buscando mi primera oportunidad como **Desarrollador Frontend Junior (100% remoto)**.
@@ -10,7 +9,14 @@
 Enfocado en construir interfaces web limpias, accesibles y 100% responsivas, transformando ideas en código escalable y mantenible.  
 Actualmente en la recta final de mi formación como Desarrollador Frontend en **Códica**.
 
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Tienda Tech Demo](https://shields.io)](https://github.io)
+[![AdminGrid Demo](https://shields.io)](https://heag91.github.io/dashboard-admin-grid/)
+
+📧 **Correo electrónico:** [aguilahector.e.d9394@gmail.com](mailto:aguilahector.e.d9394@gmail.com)
+
 </div>
+
 
 Enfocado en construir interfaces web limpias, accesibles y 100% responsivas, transformando ideas en código escalable y mantenible. Actualmente en la recta final de mi formación como Desarrollador Front-end en **Códica**.
 
