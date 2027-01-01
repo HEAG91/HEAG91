@@ -9,7 +9,7 @@
 Enfocado en construir interfaces web limpias, accesibles y 100% responsivas, transformando ideas en código escalable y mantenible.  
 Actualmente en la recta final de mi formación como Desarrollador Frontend en **Códica**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hector-aguilar-dev/)
 [![Tienda Tech Demo](https://img.shields.io/badge/Tienda_Tech_Demo-181717?style=for-the-badge&logo=github&logoColor=white)](https://heag91.github.io/tienda-tech/)
 [![AdminGrid Demo](https://img.shields.io/badge/AdminGrid_Demo-181717?style=for-the-badge&logo=github&logoColor=white)](https://heag91.github.io/dashboard-admin-grid/)
 
