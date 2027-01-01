@@ -46,6 +46,7 @@ Enfocado en construir interfaces web limpias, accesibles y 100% responsivas, tra
 
 [![JavaScript Core](https://img.shields.io/badge/JavaScript_Core-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://en.wikipedia.org/wiki/ECMAScript)
 [![CSS3 Arquitectura](https://img.shields.io/badge/CSS3_Arquitectura-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://en.wikipedia.org/wiki/Responsive_web_design)
-![HTML5](https://img.shields.io/badge/HTML5_Semántico-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+[![HTML5 Semántico](https://img.shields.io/badge/HTML5_Sem%C3%A1ntico-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://en.wikipedia.org/wiki/Semantic_HTML)
+
 
 </div>
